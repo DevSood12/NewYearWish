@@ -5,6 +5,7 @@
 
 html {
   min-height: 100%;
+  overflow: hidden;
 }
 
 body {
@@ -36,7 +37,8 @@ body {
   text-transform: uppercase;
   color: #ffd76a;
   margin-bottom: 10px;
-  font-size: 0.95rem;
+  font-size: 1.5rem;
+  font-weight: 600;
 }
 
 .year {
@@ -230,7 +232,7 @@ body {
 
 @media (max-width: 768px) {
   .small {
-    font-size: 0.85rem;
+    font-size: 1.25rem;
     letter-spacing: 4px;
   }
 
@@ -264,9 +266,9 @@ body {
   }
 
   .small {
-    font-size: 0.72rem;
+    font-size: 1rem;
     letter-spacing: 3px;
-    line-height: 1.8;
+    line-height: 1.6;
   }
 
   .year {
@@ -305,7 +307,7 @@ body {
 
 @media (max-width: 360px) {
   .small {
-    font-size: 0.65rem;
+    font-size: 0.9rem;
     letter-spacing: 2px;
   }
 
