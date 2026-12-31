@@ -39,13 +39,13 @@ NewYear-2027-Surprise/
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
+git clone <https://github.com/DevSood12/NewYearWish>
 ```
 
 ### 2. Navigate to the project folder
 
 ```bash
-cd NewYear-2027-Surprise
+cd NewYearWish
 ```
 
 ### 3. Run the project
@@ -97,7 +97,7 @@ The sender defaults to **Dev** if no sender name is provided.
 
 ## 🌐 Live Demo
 
-[Click Here to Experience the New Year Surprise](<your-live-demo-url>)
+[Click Here to Experience the New Year Surprise](<https://devsood12.github.io/NewYearWish/>)
 
 *Open the link on your phone or desktop and unwrap your surprise!*
 
